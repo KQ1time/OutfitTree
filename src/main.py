@@ -1,8 +1,9 @@
-# v.0.0.1
+# v.0.0.2
+
 import joblib
 import pandas as pd
-from data import OUTFIT_DECODE
-from train import MODEL_PATH
+from data import OUTFIT_DECODE, CAP_DECODE, BOOTS_DECODE
+from train import MODEL1_PATH, MODEL2_PATH, MODEL3_PATH
 
 def get_data():
     while True:
@@ -46,10 +47,16 @@ def main():
 
     data = {"temperature": t, "wind_speed": wind_speed, "humidity": humidity, "rain": rain}
 
-    model = joblib.load(MODEL_PATH)
-    result = model.predict(pd.DataFrame([data]))
+    model1 = joblib.load(MODEL1_PATH)
+    model2 = joblib.load(MODEL2_PATH)
+    model3 = joblib.load(MODEL3_PATH)
+    result1 = model1.predict(pd.DataFrame([data]))
+    result2 = model2.predict(pd.DataFrame([data]))
+    result3 = model3.predict(pd.DataFrame([data]))
     
-    print(OUTFIT_DECODE[result[0]])
+    print(OUTFIT_DECODE[result1[0]])
+    print(CAP_DECODE[result2[0]])
+    print(BOOTS_DECODE[result3[0]])
 
 if __name__ == "__main__":
     main()
