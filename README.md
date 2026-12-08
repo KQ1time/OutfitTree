@@ -1,4 +1,4 @@
-# WeathOut ⚡
+# OutfitTree ⚡
 Do you not know which outfit to put on? Run my script, input your weather, and you will know the outfit. 🌧
 
 ## Stack
@@ -8,7 +8,7 @@ Do you not know which outfit to put on? Run my script, input your weather, and y
 - Joblib
 
 ## How to use ⚙
-1. Download WeathOut.
+1. Download OutfitTree.
 2. Run main.py in IDE or terminal, not click.
 3. Download libraries: 
 ```py 
