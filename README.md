@@ -9,7 +9,7 @@ The API uses a trained machine learning model to generate three recommendations:
 - **Cap** – recommended headwear.
 - **Boots** – appropriate footwear.
 
-## Installation & запуск
+## Installation & running
 
 1. Install all project dependencies from the root directory.
 2. Start the API server:
